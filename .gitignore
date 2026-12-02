@@ -1,0 +1,13 @@
+## Ігнорування тимчасових файлів збірки Visual Studio та робочих даних
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+DocumentsRepository/
+Database/
+Thumbs.db
+.DS_Store
